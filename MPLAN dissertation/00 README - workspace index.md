@@ -77,6 +77,7 @@ Everything below (Paths A–D, files 18–56) is **earlier framing** kept for hi
 | `data/documents/` | Harvested PDFs and extracts |
 | `data/literature/` | Journal articles and special issues |
 | `57 READING LIST - institutional coordination (27 Oct 2026).md` | **Current reading list**, aligned to the Notion literature architecture, ranked by tier and tagged by sub-question and rival proposition |
+| `59 READING LIST - policy, documentary and discourse analysis (27 Oct 2026).md` | **Scholarly reading list** for the Raco lecture topic: CDA, documents as evidence, triangulation (L59–L91) |
 | `14 essential readings - Bartlett and core bibliography.md` | Core reading list (earlier framing) |
 
 ### Columbia exchange (separate thread)
