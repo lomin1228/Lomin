@@ -8,7 +8,23 @@
 
 ---
 
-## Current status (Aug 2026)
+## Current status (26 Oct 2026)
+
+**Source of truth:** Notion → MPlan Dissertation Hub → *Dissertation — Consolidated Research Plan, Literature & Full Update Log | 26 October 2026*. The Cursor rule `.cursor/rules/mplan-dissertation-current-direction.mdc` carries the same summary.
+
+| Item | Status |
+|---|---|
+| Topic | Institutional coordination of land, infrastructure and housing delivery: **Thamesmead** (incl. Waterfront) vs **Barking Riverside**, with a prospective assessment of Labour's New Towns Programme |
+| Preferred RQ | How do institutional arrangements shape the coordination of land, infrastructure and housing delivery in Thamesmead and Barking Riverside, and to what extent could Labour's proposed New Towns governance mechanisms address the barriers identified? |
+| Method | Documentary analysis + 10–14 professional interviews; episode-level process tracing (agreed in principle with Ben, Oct 2026) |
+| Ethics | UCL ethics, information sheet and consent to finish before any recruitment |
+| Next deadline | Literature review + methods draft, reported 16 Nov 2026 (confirm) |
+| Fieldwork window | Nov–Dec 2026, before Columbia exchange (Jan 2027) |
+| Reading list | `57 READING LIST - institutional coordination (27 Oct 2026).md` (also in Notion, inside the 26 Oct consolidated note) |
+
+Everything below (Paths A–D, files 18–56) is **earlier framing** kept for history and reusable verified references.
+
+### Earlier status (Aug 2026, superseded)
 
 | Item | Status |
 |---|---|
@@ -60,7 +76,8 @@
 | `data/document_harvest_list.md` | Primary document register (Thamesmead topic) |
 | `data/documents/` | Harvested PDFs and extracts |
 | `data/literature/` | Journal articles and special issues |
-| `14 essential readings - Bartlett and core bibliography.md` | Core reading list |
+| `57 READING LIST - institutional coordination (27 Oct 2026).md` | **Current reading list**, aligned to the Notion literature architecture, ranked by tier and tagged by sub-question and rival proposition |
+| `14 essential readings - Bartlett and core bibliography.md` | Core reading list (earlier framing) |
 
 ### Columbia exchange (separate thread)
 | Path | Purpose |
@@ -69,7 +86,7 @@
 
 ---
 
-## Three possible dissertation paths
+## Three possible dissertation paths (Aug–Sep 2026, superseded by the Oct 2026 direction)
 
 ```
 Path A (submitted)     Affordability semantics — Thamesmead + Elephant Park
@@ -86,9 +103,10 @@ Path C (new synthesis) Waterfront affordable housing — three cities, one decad
 
 ---
 
-## Immediate next steps
+## Immediate next steps (from the 26 Oct consolidation)
 
-1. Read `19` — map supervisor feedback to specific proposal sections
-2. Read `20` — decide whether Path C is worth pitching to Ben
-3. If pitching Path C: adapt `18/03 email to Ben` or write a new one referencing waterfront + Columbia semester
-4. Do **not** archive Path A materials until Ben confirms a topic change
+1. By 8 Nov: agree the RQ, objectives and 1–2 episodes per case with Ben; submit the ethics application, information sheet and consent form
+2. Read the Tier 1 spine in `57` and annotate it in full text, not just abstracts
+3. By 16 Nov (confirm): literature review + full methods draft
+4. Mid-Nov–Dec: approved interviews and document collection; keep evidence and contradiction logs
+5. Confirm the module (BPLN0039 vs BPLN0008), word limit and submission date

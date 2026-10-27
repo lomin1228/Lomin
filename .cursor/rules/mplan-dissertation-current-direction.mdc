@@ -1,0 +1,30 @@
+---
+description: Current MPlan dissertation direction (institutional coordination, Thamesmead vs Barking Riverside, prospective new towns). Read before any dissertation drafting, literature, methods or planning work.
+alwaysApply: true
+---
+
+# MPlan dissertation: current direction (as of 26 Oct 2026)
+
+Source of truth: Notion "MPlan Dissertation Hub" → "Dissertation — Consolidated Research Plan, Literature & Full Update Log | 26 October 2026" (consolidates the 17–22 Oct pages under "MPlan Dissertation — Institutional Coordination | October 2026"). Check Notion "Working notes — add here" for anything newer.
+
+- Student: James Yick Long Li, MPlan City Planning, UCL Bartlett. Supervisor: Prof. Ben Clifford. Tutor: Juliana.
+- Topic: comparative institutional study of how land, infrastructure and housing delivery are coordinated in **Thamesmead** (incl. Thamesmead Waterfront, the proposed new-town location) and **Barking Riverside**, plus a **prospective** assessment of Labour's New Towns Programme.
+- Preferred question: How do institutional arrangements shape the coordination of land, infrastructure and housing delivery in Thamesmead and Barking Riverside, and to what extent could Labour's proposed New Towns governance mechanisms address the barriers identified?
+- Four objectives: (1) diagnose 1–2 dated coordination episodes per case; (2) explain mechanisms (powers, land, finance, risk); (3) characterise proposed vs operative programme architecture (Taskforce 2025, Draft Programme Mar 2026, Planning and Infrastructure Act 2025 Part 4 ss.100–104); (4) evaluate prospective instrument fit via interviews. Output is a problem → mechanism → proposed instrument → implementation condition → counterargument table, never an impact score.
+- Method: qualitative comparative case study; documentary analysis + 10–14 semi-structured professional interviews (pending UCL ethics); episode-level process tracing; deductive + inductive coding.
+- Analytical dimensions: decision authority; coordination/dependencies; accountability/commitment status; land control/assembly; funding and infrastructure sequencing. Affordability, displacement and participation are secondary accountability checks only.
+- Literature architecture: Part I coordination problem; Part II institutional capacity; Part III English townbuilding and London baseline; Part IV ex-ante assessment and method; Part V distribution/accountability. Reading list: `MPLAN dissertation/57 READING LIST - institutional coordination (27 Oct 2026).md`, mirrored in Notion as a page inside the 26 Oct consolidated note. Notion "Literature and policy reading matrix" holds L01–L30; the list proposes L31–L58.
+- Core lens (Notion, 17 Oct): capacity (Wu et al.), complexity (Salet et al.) and coordination (Feiock) as interacting dimensions, not a score. Rival propositions to test: P1 a lead vehicle helps when it combines authority, resources and commitments; P2 a new layer adds complexity; P3 brokerage works without consolidation; P4 market, site or timing explains the effects.
+- Sub-question 4 includes a function-by-function NSIP comparison. Crews Hill is an optional short sensitivity check, not a third case.
+- Handbook supplied: BPLN0039, 12,000 words (13,200 max, plus appendices up to 6,000), about 2,100 for the literature chapter, Harvard style. AI use must be assistive and acknowledged, so keep an AI-use log. Module and deadline are still to be confirmed against the BPLN0008/15,000-word notes.
+
+Rules:
+- Never claim programme outcomes, accelerated delivery or housing effects for undelivered new towns. Separate proposed, adopted, legally commenced, funded, contracted and delivered.
+- Barking Riverside is an existing development and comparator, not a new town or development corporation. Its Overground extension used a Transport and Works Act order, not an NSIP DCO. Thamesmead Waterfront is not the whole Thamesmead estate.
+- NSIP and Opportunity Areas are context comparators, not cases. Brownfield suitability, airport, water and amenity issues are out of scope.
+- House of Lords committee recommendations are scrutiny evidence, not government policy. Recheck programme designation status at the cut-off.
+- Things Ben agreed: the broad comparison, interviews + documents, prospective framing, ethics urgency, exclusions. Exact RQ wording, objectives, sample and episodes are proposals, not sign-offs.
+- Deadlines: literature review + methods draft reported due 16 Nov 2026 (confirm); ethics before any recruitment; collect data Nov–Dec before Columbia exchange (Jan 2027). Confirm module (BPLN0039 vs BPLN0008), word limit and submission date.
+- Local files numbered 18–56 and Paths A–D in the README (affordability semantics, land tax, waterfront, Lendlease, regeneration vs new town) are earlier framings, not current direction. Reuse their verified references, not their questions or arguments.
+- Don't put interview audio, consent forms or identifiable transcripts in Notion or this repo.
+- Harvard referencing. Never invent citations; mark unverified details "(check)".
