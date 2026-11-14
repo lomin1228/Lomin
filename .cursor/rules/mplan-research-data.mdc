@@ -1,0 +1,26 @@
+---
+description: Single research workbook for the MPlan dissertation; apply whenever adding, citing or changing any statistic, figure, case fact or source in the MPLAN dissertation folder
+globs: MPLAN dissertation/**
+alwaysApply: false
+---
+
+# MPlan research data: one workbook only
+
+All research data live in `MPLAN dissertation/data/MPLAN_research_data.xlsx`. Never start a second spreadsheet or keep figures only in a chapter or note.
+
+When a figure is added, changed or cited:
+
+1. Save the official file in `MPLAN dissertation/data/statistics/raw/` (legal, open sources only).
+2. Add a row to the `SOURCES` list in `data/statistics/build_research_workbook.py` (new S-ID, publisher, title, year, URL, local file, licence).
+3. For a new statistical table, add a `tab_*` function to the builder; do not hand-edit auto tabs (README, Sources, A_ to J_).
+4. Rerun: `/tmp/ocrenv/bin/python "MPLAN dissertation/data/statistics/build_research_workbook.py"` (any Python with openpyxl works).
+5. Hand-maintained tabs (K_Document_inventory, L_Commitment_matrix, M_Sample_checklist, N_Case_facts, O_Cross_reference, Changelog) are edited directly with openpyxl; the builder never overwrites them.
+6. Every figure that appears in Chapters 2 to 8 gets a row in `O_Cross_reference` (chapter/section, statement, value, unit, citation, S-ID or D-ID, tab and cell, verified Y/N, by/date).
+7. Add a dated line to `Changelog`.
+
+Rules:
+
+- Never convert affordable-housing shares between units, habitable rooms and floorspace; record the unit as published.
+- Pair each affordability threshold with the income measure it was defined on: Living Rent = 28% of net lower-quartile earnings for all employee jobs (one-sided test against gross pay; equivalence 1.0/1.3/1.6 by bedroom); London Living Rent = one third of median gross household income (setting rule), with 40% of net (net = 70% of gross) and £75,000 only as the GLA ceiling. Never apply the GLA 70% factor to Living Rent rows. State the service-charge basis of every rent.
+- Quote only text seen in a file or fetched page; mark unverified items "(check)".
+- Prefer direct official downloads; use Context.dev only when a needed dataset cannot be found otherwise.

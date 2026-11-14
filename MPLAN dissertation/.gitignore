@@ -1,0 +1,10 @@
+
+# Reading-notes toolchain
+.venv-reading-notes/
+reading notes/_extract/
+reading notes/highlighted/
+
+# Reading audio MP3s (large)
+reading audio/**/*.mp3
+reading audio/**/*.jsonl
+reading audio/**/*.partial.*
